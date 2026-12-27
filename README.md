@@ -1,24 +1,17 @@
-# LinoriaLib
-A Roblox UI library inspired by Splix, BBot and many others.
+# Axiom
 
-Used in the Linoria script hub: https://kyaru.cloud
+[Axiom](https://github.com/zulquix/Axiom) is a Roblox UI library based on LinoriaLib. Build tabbed windows with sliders, toggles, dropdowns and controls that appear when their dependencies are met.
 
-###### Example Script: 
-* [Example](Example.lua)
+## Getting started
 
-###### Interface Addons:
-* [Theme Manager](addons/ThemeManager.lua)&nbsp;&nbsp;|&nbsp;&nbsp;[Save Manager](addons/SaveManager.lua) 
+[Example.lua](Example.lua) loads [Library.lua](Library.lua), [Theme Manager](addons/ThemeManager.lua) and [Save Manager](addons/SaveManager.lua) from the main branch of this repository. Keep the addons folder alongside Library.lua.
 
-## Features
-- Tabs, group boxes, and tab boxes
-- Almost any UI element you would ever need (toggles, sliders, dropdowns, etc)
-- Interface automatically becomes scrollable whenever there are too many UI elements
-- Dependency boxes, allowing you to easily hide/show UI elements depending on the state of other UI elements
+The demo uses an environment with game:HttpGet, loadstring and local file access. It stores themes under Axiom and configurations under Axiom/specific-game. Change specific-game in the example to keep settings separate for each project.
 
-## Interface Preview
-<img src="https://i.imgur.com/qs0Hqc6.png" />
+## Credits
 
-## Contributors
+Axiom builds on LinoriaLib by violin-suzutsuki and contributors. See the [MIT license](LICENSE).
+
 - Inori: Main developer.
 - Wally: Cleaning up verbose code, extending library functionality.
 - Stefanuk: Extending library functionality.
